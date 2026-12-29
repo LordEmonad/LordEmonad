@@ -6,20 +6,27 @@
   </picture>
 </a>
 
-## From the Emonad Foundation
+<table>
+  <tr>
+    <th width="50%"><a href="https://github.com/LordEmonad/bloodsynth">Bloodsynth</a></th>
+    <th width="50%"><a href="https://github.com/LordEmonad/LaserLab">LaserLab</a></th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/LordEmonad/bloodsynth"><img src="https://raw.githubusercontent.com/LordEmonad/bloodsynth/main/docs/screens/Director.png" alt="Bloodsynth Director showing the waveform of a sound effect" width="100%"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/LordEmonad/LaserLab"><img src="https://raw.githubusercontent.com/LordEmonad/LaserLab/main/docs/signal.jpg" alt="LaserLab preview from the Signal trailer" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td valign="top">Design sound effects offline on Apple silicon. Shift a single footstep in time while the rain keeps falling.</td>
+    <td valign="top">A local AI workspace for code, voice and media. Ask for a change, run the result and point to what needs fixing.</td>
+  </tr>
+</table>
 
-[Play the games](https://emonad.lol/games/) · [Meet Emonad](https://emonad.lol/) · [Studio releases](https://foundation.emonad.lol/) · [@emonadmeme](https://x.com/emonadmeme)
+## Games and art
 
-| Start here | Try this |
-| --- | --- |
-| Five minutes in a browser | [Skate to the beat](https://emoskate.emonad.lol/) or [play a round of pinball](https://emopinball.emonad.lol/) |
-| A night with friends | [Build a Beancat Ops arena](https://beancat.emonad.lol/), [drop into Emo Royale](https://emonad.lol/games/emo-royale/) or [survive Zombeans](https://beancat.emonad.lol/zombeans/) |
-| A Windows game in development | [Explore The Emoverse](https://emoverse.emonad.lol/) and [get the free public pre-alpha](https://emonad.itch.io/emo) |
-| Art for your own project | [Pixel Pack](https://emonad.lol/game-assets.html) · [Logos and character art](https://emonad.lol/media-kit) · [Usage terms](https://vpl.emonad.lol/) |
+**[Play Emo Arcade](https://emonad.lol/arcade.html)** · Six free browser games on mobile and desktop.
 
-### Studio tools
+- **Multiplayer** · [Beancat Ops](https://beancat.emonad.lol/) · [Emo Royale](https://emonad.lol/games/emo-royale/) · [Zombeans](https://beancat.emonad.lol/zombeans/)
+- **Create** · [Pixel Pack](https://emonad.lol/game-assets.html) · [Logos and character art](https://emonad.lol/media-kit) · [Usage terms](https://vpl.emonad.lol/)
+- **Share** · [Reaction GIFs](https://emonad.lol/gifs.html) · [Meme maker](https://emonad.lol/meme-maker.html) · [Community group](https://t.me/+8RP7jI5wA3o2N2Fh)
 
-- [LaserLab](https://github.com/LordEmonad/LaserLab) brings code, voice, images and video into a shared workspace.
-- [Bloodsynth](https://github.com/LordEmonad/bloodsynth) is a sound design studio and instrument suite for Apple silicon, in early development.
-
-[Reaction GIFs](https://emonad.lol/gifs.html) · [Meme maker](https://emonad.lol/meme-maker.html) · [Community group](https://t.me/+8RP7jI5wA3o2N2Fh)
+[Meet Emonad](https://emonad.lol/) · [The Emonad Foundation](https://foundation.emonad.lol/) · [@emonadmeme](https://x.com/emonadmeme)
