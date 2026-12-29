@@ -26,7 +26,7 @@
 **[Play Emo Arcade](https://emonad.lol/arcade.html)** · Six free browser games on mobile and desktop.
 
 - **Multiplayer** · [Beancat Ops](https://beancat.emonad.lol/) · [Emo Royale](https://emonad.lol/games/emo-royale/) · [Zombeans](https://beancat.emonad.lol/zombeans/)
-- **Create** · [Pixel Pack](https://emonad.lol/game-assets.html) · [Logos and character art](https://emonad.lol/media-kit) · [Usage terms](https://vpl.emonad.lol/)
+- **Create** · [Pixel Pack](https://emonad.lol/game-assets.html) · [VPL library](https://vpl.emonad.lol/) for character art, 3D models and usage terms
 - **Share** · [Reaction GIFs](https://emonad.lol/gifs.html) · [Meme maker](https://emonad.lol/meme-maker.html) · [Community group](https://t.me/+8RP7jI5wA3o2N2Fh)
 
 [Meet Emonad](https://emonad.lol/) · [The Emonad Foundation](https://foundation.emonad.lol/) · [@emonadmeme](https://x.com/emonadmeme)
